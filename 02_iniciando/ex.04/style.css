@@ -1,0 +1,27 @@
+/* Comando para alterar a cor do site */
+body {
+    background-color: rgb(221, 1, 1);
+}
+
+h2{
+    color: blue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+    text-align: center;
+}
+
+h3{
+    color: blue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+    text-align: center;
+}
+
+/* alterção da cor, escolha da fonte do texto, tamanho do texto e centralização do texto. */
+
+h4{
+    color: blue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+    text-align: center;
+}
